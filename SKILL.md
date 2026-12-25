@@ -5,21 +5,33 @@ description: >-
   reflects understanding back for confirmation, and locks a concise spec before coding.
   Use when requirements are vague or before writing a PRD or implementation plan.
 license: MIT
+compatibility: Product discovery, greenfield apps, and feature scoping
+metadata:
+  author: Henry
+  version: "1.1.0"
+  category: fullstack-squad
+allowed-tools: read_file write_file edit_file
 ---
 
 # Brainstorming
 
 ## Overview
-Prevents wasted implementation by uncovering real user intent, constraints, and non-goals before writing specs or code.
+
+Prevents wasted implementation and mid-build rewrites by uncovering real user intent, constraints, and Non-Goals before writing `.specs/` or application code.
+
+Follow `references/shared/git-policy.md` for commits, and see [eval-cases.md](references/eval-cases.md).
 
 ## When to Use
-- **Use when:** A user shares an open-ended idea, ambiguous feature request, or says "help me design X".
+
+- **Use when:** A user shares an open-ended idea, ambiguous feature request, or asks to design/plan a new product.
 - **NOT for:** Already-specified bug fixes or explicit single-file edits.
 
 ## Core Process
-1. **Ask One Question at a Time:** Ask the single highest-leverage clarifying question (prefer multiple-choice when options are clear) rather than dumping a 10-question form.
-2. **Reflect Back:** Summarize understood goal, target user, constraints, and explicit Non-Goals in 3–5 bullets (~95% confidence before proceeding; see `references/eval-cases.md`).
-3. **Lock Short Spec:** Once confirmed, hand off to `product-requirements-analyst` (or write the concise spec).
+
+1. **Assess Readiness & Ambiguity:** Identify which core dimensions are still open (target users, core workflow, auth/roles, data/integrations, deployment/budget constraints).
+2. **Ask One Focused Question at a Time:** Ask the single highest-leverage clarifying question per turn (preferring numbered/multiple-choice options with a recommended default) rather than dumping a 10-question wall.
+3. **Reflect Understanding & Non-Goals:** Summarize the agreed goal, user roles, constraints, and explicit **Non-Goals** in 3–5 crisp bullets once ~95% confidence is reached.
+4. **Lock Spec & Hand Off:** Upon user confirmation, hand off cleanly to `product-requirements-analyst` (or `corporate-web-architect` for 3-portal corporate sites).
 
 ## Common Rationalizations
 
@@ -35,4 +47,4 @@ Prevents wasted implementation by uncovering real user intent, constraints, and 
 
 ## Verification
 
-- [ ] Core goal, constraints, and Non-Goals confirmed by user before hand-off (`references/eval-cases.md`).
+- [ ] Core goal, constraints, and Non-Goals confirmed by user before hand-off ([eval-cases.md](references/eval-cases.md)).
