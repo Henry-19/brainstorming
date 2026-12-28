@@ -1,9 +1,6 @@
 ---
 name: brainstorming
-description: >-
-  Clarifies ambiguous product ideas through one-question-at-a-time interviewing,
-  reflects understanding back for confirmation, and locks a concise spec before coding.
-  Use when requirements are vague or before writing a PRD or implementation plan.
+description: Clarifies vague product ideas via one-question-at-a-time interviewing and confirms Non-Goals. Use when requirements are ambiguous before writing a PRD or plan.
 license: MIT
 compatibility: Product discovery, greenfield apps, and feature scoping
 metadata:
